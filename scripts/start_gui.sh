@@ -1,6 +1,7 @@
 xhost + # Allow the container to access the display
 
 sudo docker run --gpus all --rm -it \
+-e DISPLAY=$DISPLAY \
 -e LOCAL_USER_ID="$(id -u)" \
 -v /dev/dri:/dev/dri \
 -v /tmp/.X11-unix/:/tmp/.X11-unix \
